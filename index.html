@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LCM Lab — Interactive Game for Grades 4-7</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-animation">
+    <div class="math-symbol">×</div>
+    <div class="math-symbol">÷</div>
+    <div class="math-symbol">=</div>
+    <div class="math-symbol">+</div>
+  </div>
+
+  <header>
+    <div class="logo">
+      <div class="logo-icon">LCM</div>
+      <h1>LCM Laboratory</h1>
+    </div>
+    <p class="subtitle">Discover the magic of Least Common Multiples through play!</p>
+  </header>
+
+  <main>
+    <section class="game-container">
+      <div class="control-panel">
+        <div class="difficulty-selector">
+          <label>Difficulty Level:</label>
+          <div class="difficulty-buttons">
+            <button class="difficulty-btn active" data-level="easy">Easy</button>
+            <button class="difficulty-btn" data-level="medium">Medium</button>
+            <button class="difficulty-btn" data-level="hard">Hard</button>
+          </div>
+        </div>
+        
+        <div class="action-buttons">
+          <button id="newBtn" class="btn-primary">
+            <span class="btn-icon">🎮</span>
+            New Round
+          </button>
+          <button id="hintBtn" class="btn-secondary">
+            <span class="btn-icon">💡</span>
+            Show Hint
+          </button>
+        </div>
+        
+        <div class="score-display">
+          <div class="score-label">SCORE</div>
+          <div class="score-value" id="score">0</div>
+        </div>
+      </div>
+
+      <div class="game-board">
+        <div class="numbers-display">
+          <div class="number-card">
+            <div class="number-label">Number A</div>
+            <div class="number-value" id="aNum">—</div>
+            <div class="multiples-container">
+              <div class="multiples-label">Multiples</div>
+              <div id="multiplesA" class="multiples-grid"></div>
+            </div>
+          </div>
+          
+          <div class="vs-badge">VS</div>
+          
+          <div class="number-card">
+            <div class="number-label">Number B</div>
+            <div class="number-value" id="bNum">—</div>
+            <div class="multiples-container">
+              <div class="multiples-label">Multiples</div>
+              <div id="multiplesB" class="multiples-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="target-section">
+          <div class="target-card">
+            <h3>🎯 Mission: Find the LCM</h3>
+            <div class="mission-text">Click the smallest number that appears in both lists above</div>
+            <div id="message" class="message-display">Start a new round to begin!</div>
+          </div>
+          
+          <div id="explain" class="explanation-box">
+            <div class="explanation-header">Explanation</div>
+            <div class="explanation-content">Start playing to see explanations here!</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="instructions">
+      <div class="instructions-card">
+        <h3>📚 How to Play</h3>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <p>Click <strong>New Round</strong> to get two numbers</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <p>Study the multiples of both numbers</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <p>Find the <em>smallest</em> common multiple</p>
+          </div>
+          <div class="step">
+            <div class="step-number">4</div>
+            <p>Click it to score points!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>Made with ❤️ for math education</p>
+      <p class="tech-note">Open <code>index.html</code> in your browser or run with XAMPP/WAMP</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
